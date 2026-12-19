@@ -13,4 +13,4 @@ GOAT is a personal project shared with friends. It is designed to use your local
 Platform: Windows x64
 Project: Independently developed
 
-You can paste this into the repository’s README.md so people see it when they open the project.
+GOAT Browser for Windows — lightweight browsing with built-in ad blocking, dark mode and customizable themes.
